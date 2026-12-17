@@ -4,7 +4,7 @@ Live site: https://mahmoud-elmeligy.awel-shoghlana.workers.dev
 
 Personal portfolio of Mahmoud Elmeligy, junior full-stack developer (React, Node.js). Arabic RTL with an English toggle and a light/dark theme.
 
-The site is one self-contained HTML file: styles, script, images and the CV (as a base64 PDF behind the download button) all live in `index.html`. There is no build step. `robots.txt` sets the content signals.
+The site is one self-contained HTML file: styles, script and project images all live in `index.html`, and the CV is a separate PDF under `cv/`. There is no build step. `robots.txt` sets the content signals.
 
 ## Six live projects linked from the page
 
@@ -25,4 +25,7 @@ The site runs as a Cloudflare Worker with static assets:
 
 ## CV
 
-The downloadable CV is embedded in `index.html` as a base64 PDF, so it is served from the same origin with no extra file. To replace it, swap the base64 string in the `cvPdfBase64` constant.
+The downloadable CV is a real PDF in the repo at `cv/Mahmoud-Elmeligy-CV.pdf`, served from the same
+origin. The hero button, the nav button and the contact section all link to it with
+`download="Mahmoud Elmeligy CV.pdf"`, so it saves under that name. To replace the CV, drop a new PDF
+at the same path (keep the filename) and redeploy.
